@@ -15,7 +15,7 @@ System Requirements:
 
 #### Clone this repo using:
 ```bash
-git clone https://github.com/Shido/shido-upgrade-v3.2.0.git
+git clone https://github.com/ShidoGlobal/shido-upgrade-v3.2.0.git
 
 ```
 ## Run this script file for upgrade:
